@@ -1,8 +1,8 @@
 {
   "public": {
     "default": {
-      "commerce-core-endpoint": "https://na1-sandbox.api.commerce.adobe.com/X4uV4vkhvBP1zT1S9PtPYG/graphql",
-      "commerce-endpoint": "https://na1-sandbox.api.commerce.adobe.com/X4uV4vkhvBP1zT1S9PtPYG/graphql",
+      "commerce-core-endpoint": "https://na1-sandbox.api.commerce.adobe.com/2LLdnRb6fPeeZdmiMjp3BF/graphql",
+      "commerce-endpoint": "https://na1-sandbox.api.commerce.adobe.com/2LLdnRb6fPeeZdmiMjp3BF/graphql",
       "headers": {
         "all": {
           "Store": "default"
